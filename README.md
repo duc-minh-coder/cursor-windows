@@ -1,6 +1,6 @@
 # Cursor Anime cho Windows
 
-Bốn bộ con trỏ chuột theo chủ đề Thám tử lừng danh Conan và Doraemon.
+Năm bộ con trỏ chuột theo chủ đề Thám tử lừng danh Conan và Doraemon.
 
 ## Chọn bộ con trỏ
 
@@ -10,6 +10,7 @@ Bốn bộ con trỏ chuột theo chủ đề Thám tử lừng danh Conan và D
 | [Detective-Conan-Cursors](./Detective-Conan-Cursors/) | Detective Conan | [Ảnh](./Detective-Conan-Cursors/Preview.png) |
 | [Doraemon-Cursors](./Doraemon-Cursors/) | Doraemon & Friends | [Ảnh](./Doraemon-Cursors/Preview.png) |
 | [Doraemon-Gadget-Club](./Doraemon-Gadget-Club/) | Doraemon Gadget Club | [Ảnh](./Doraemon-Gadget-Club/Preview.png) |
+| [Doraemon-Gadget-Club-Animated](./Doraemon-Gadget-Club-Animated/) | Doraemon Gadget Club Animated | [Ảnh động](./Doraemon-Gadget-Club-Animated/Animation-Preview.gif) |
 
 ## Cài đặt
 
